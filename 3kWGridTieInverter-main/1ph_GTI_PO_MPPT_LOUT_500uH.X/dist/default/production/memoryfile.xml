@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project>
+  <executable name="dist/default/production/1ph_GTI_PO_MPPT_LOUT_500uH.X.production.elf">
+    <memory name="data">
+      <units>bytes</units>
+      <length>8192</length>
+      <used>3258</used>
+      <free>4934</free>
+    </memory>
+    <memory name="program">
+      <units>bytes</units>
+      <length>66432</length>
+      <used>20010</used>
+      <free>46422</free>
+    </memory>
+  </executable>
+</project>

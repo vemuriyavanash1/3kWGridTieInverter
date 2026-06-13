@@ -1,0 +1,1 @@
+ -c -mcpu=$(MP_PROCESSOR_OPTION)  -omf=elf -DXPRJ_default=$(CND_CONF)    -Wa,-g,--no-relax$(MP_EXTRA_AS_POST)  -mdfp="${DFP_DIR}/xc16"C:\Users\I76319\OneDrive - Microchip Technology Inc\Desktop\WORK\Grid-Tie\1PH-GridTie\Software\1ph_GTI_PO_MPPT_LOUT_500uH.X\vCMPP_asm.s
